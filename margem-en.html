@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<script data-appearance>;(()=>{"use strict";const c=document.documentElement;c.classList.add("js");const i=document.querySelector('meta[name="theme-color"]');const r=window.matchMedia("(prefers-color-scheme: dark)");const s="ascensao.tiago.tema";let t="system";function a(){const e=t==="system"?r.matches:t==="dark";c.dataset.theme=e?"dark":"light";i.content=e?"#0e0e11":"#ffffff";const o=document.getElementById("theme-toggle");if(!o)return;o.setAttribute("aria-checked",String(e));o.title=e?o.dataset.light:o.dataset.dark;for(const d of document.querySelectorAll("[data-theme-choice]")){d.setAttribute("aria-pressed",String(d.dataset.themeChoice===t))}}function n(){try{const e=localStorage.getItem(s);t=e==="dark"||e==="light"?e:"system"}catch{}a()}n();document.addEventListener("DOMContentLoaded",a,{once:true});window.addEventListener("routeupdate",a);window.addEventListener("pageshow",e=>{if(e.persisted)n()});window.addEventListener("storage",e=>{if(e.key===s||e.key===null)n()});r.addEventListener("change",()=>{if(t==="system")a()});document.addEventListener("click",e=>{const o=e.target.closest("#theme-toggle,[data-theme-choice]");if(!o)return;t=o.dataset.themeChoice||(c.dataset.theme==="dark"?"light":"dark");try{if(t==="system")localStorage.removeItem(s);else localStorage.setItem(s,t)}catch{}a()})})();</script>
+<title>Customer margin calculator | Ascensão</title>
+<meta name="description" content="Estimate 90-day contribution per acquired customer, including repeat purchases, acquisition spend and variable costs.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascensão">
+<meta property="og:title" content="Customer margin calculator | Ascensão">
+<meta property="og:description" content="Estimate 90-day contribution per acquired customer, including repeat purchases, acquisition spend and variable costs.">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="pt-BR" href="margem.html">
+<link rel="alternate" hreflang="en" href="margem-en.html">
+<link rel="icon" href="assets/ascensao.png" type="image/png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/alfinet.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/editorial.css">
+<link rel="stylesheet" href="assets/tema.css">
+<link rel="stylesheet" href="assets/prisma.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-ds="alfinet" class="p-margem">
+<a href="#principal" class="skip">Skip to content</a>
+   <div class="notice" id="topo"><span>See how AI handles a sales exception.</span><a href="ia-en.html">Open demo</a></div>
+   <header class="mast">
+    <div class="ds-wrap mast-grid">
+      <a class="brand" href="index-en.html" aria-label="Ascensão Company, home"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a>
+      <div class="mainmenu" id="nav">
+        <nav aria-label="Main" class="menu-links">
+          <div class="services-trigger">
+            <button type="button" id="menu-services" class="enhance" aria-expanded="false" aria-controls="services-menu">Services<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-chevron"><path d="m6 9 6 6 6-6"/></svg></button>
+            <noscript><a href="servicos-en.html">Services</a></noscript>
+            <div id="services-menu" class="mega" hidden>
+    <div class="ds-wrap">
+      <div class="mega-grid">
+        <div>
+          <a class="mega-name" href="servicos-en.html#economia-real">Real economy businesses</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-economia-real" aria-label="Options for Real economy businesses"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-economia-real"><a href="servicos-en.html#hospitais">Hospitals</a><a href="servicos-en.html#clinicas">Clinics</a><a href="servicos-en.html#lojas-fisicas">Retail stores</a><a href="servicos-en.html#servicos-em-campo">Field services</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos-en.html#crescimento">DTC growth</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-crescimento" aria-label="Options for DTC growth"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-crescimento"><a href="servicos-en.html#midia">Media strategy and buying</a><a href="servicos-en.html#mercado">Market intelligence</a><a href="servicos-en.html#criativos">Campaign creative and UGC</a><a href="servicos-en.html#crm">CRM and retention</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos-en.html#commerce">E-commerce</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-commerce" aria-label="Options for E-commerce"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-commerce"><a href="servicos-en.html#loja">Store design and migration</a><a href="servicos-en.html#performance">Performance and technical SEO</a><a href="servicos-en.html#conversao">Conversion and checkout</a><a href="servicos-en.html#integracoes">Integrations and sales channels</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos-en.html#engenharia">Engineering and AI</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-engenharia" aria-label="Options for Engineering and AI"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-engenharia"><a href="servicos-en.html#venda">AI-assisted sales</a><a href="servicos-en.html#agentes">AI agents and automation</a><a href="servicos-en.html#visibilidade">AI search visibility</a><a href="servicos-en.html#fde">Embedded engineering</a></div>
+        </div>
+      </div>
+      <div class="mega-end"><a href="servicos-en.html" class="inline-link">Explore all services</a>
+        <a href="margem-en.html" class="inline-link">Margin calculator</a></div>
+    </div>
+  </div>
+          </div>
+          <a href="index-en.html#vitrine">Performance</a>
+<a href="ia-en.html">AI in action</a>
+<a href="index-en.html#diferenciais">Why Ascensão</a>
+<a href="index-en.html#ecossistema">Ecosystem</a>
+<a href="metodo-en.html">Method</a>
+<a href="insights-en.html">Insights</a>
+          <a href="margem-en.html" class="narrow-only">Margin calculator</a>
+          <a href="contato-en.html" class="narrow-only">Talk to a specialist</a>
+        </nav>
+        <div class="narrow-only"><nav class="languages" aria-label="Language"><a data-locale="pt" lang="pt-BR" href="margem.html" hreflang="pt-BR" aria-label="Português" >PT</a><a data-locale="en" lang="en" href="margem-en.html" hreflang="en" aria-label="English" aria-current="true">EN</a></nav></div>
+      </div>
+      <div class="mast-tools">
+        <nav class="languages" aria-label="Language"><a data-locale="pt" lang="pt-BR" href="margem.html" hreflang="pt-BR" aria-label="Português" >PT</a><a data-locale="en" lang="en" href="margem-en.html" hreflang="en" aria-label="English" aria-current="true">EN</a></nav>
+        <button type="button" class="theme-toggle enhance" id="theme-toggle" role="switch" aria-checked="false"
+    aria-label="Dark mode" data-light="Switch to light mode" data-dark="Switch to dark mode">
+    <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg>
+  </button>
+        <a class="ds-action" data-variant="header" href="contato-en.html"><span class="wide-text">Talk to a specialist</span><span class="small-text">Contact</span></a>
+        <button type="button" aria-controls="nav" aria-expanded="false" id="nav-button" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-menu"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-close"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+   </header>
+<main id="principal" tabindex="-1">
+<section class="ds-wrap intro page-intro">
+   <p class="ds-label ">Calculator &nbsp; / &nbsp; Contribution margin</p>
+   <h1 class="ds-title">What does each customer contribute in 90 days?</h1>
+   <p class="lead">Enter totals for a group of new customers. Include their repeat orders within 90 days of each first purchase. The default numbers are illustrative.</p>
+  </section>
+  <section class="ds-wrap calculator" data-calculator aria-label="Margin calculator">
+   <noscript>Enable JavaScript to use your own numbers. The formula is below.</noscript>
+   <div class="cols enhance">
+    <form class="ds-form calc-form" autocomplete="off" novalidate>
+      <div class="calc-heading"><h2>Group totals</h2>
+       <button type="reset" class="inline-link">Reset example</button>
+      </div>
+      <div class="entry">
+        <label for="c-n">New customers</label>
+        <div class="number-input">
+         <input class="ds-field" type="text" maxlength="18" id="c-n" data-amount="n" inputmode="numeric" value="100" aria-describedby="calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-inicial">Net first-order sales</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-inicial" data-amount="inicial" inputmode="decimal" value="24000" aria-describedby="currency calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-volta">Net repeat-order sales</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-volta" data-amount="volta" inputmode="decimal" value="6000" aria-describedby="currency calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-variaveis">Variable order costs</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-variaveis" data-amount="variaveis" inputmode="decimal" value="18000" aria-describedby="currency calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-investido">Acquisition spend</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-investido" data-amount="investido" inputmode="decimal" value="8000" aria-describedby="currency calc-error" required>
+        </div>
+       </div>
+      <p id="calc-error" role="alert"></p>
+      <p class="small" id="currency">Values in Brazilian reais. This calculation runs in your browser only.</p>
+    </form>
+    <div class="estimate">
+     <div aria-live="polite" aria-atomic="true">
+      <p class="ds-label ">Contribution per new customer</p>
+      <output class="amount" data-result="pessoa">—</output>
+      <p class="small">After acquisition, before fixed costs.</p>
+      <dl>
+        <div><dt>90-day net sales</dt><dd data-result="liquido">—</dd></div><div><dt>Customer acquisition cost</dt><dd data-result="cac">—</dd></div><div><dt>Total group contribution</dt><dd data-result="total">—</dd></div><div><dt>Margin on net sales</dt><dd data-result="taxa">—</dd></div>
+      </dl>
+     </div>
+     <div class="ds-actions"><button data-print type="button" class="ds-action">Print results</button><a href="#calculo" class="inline-link">See the formula</a></div>
+    </div>
+   </div>
+  </section>
+  <section class="ds-wrap ds-section faq" id="calculo">
+    <div><p class="ds-label ">Method</p><h2 class="ds-heading">Behind the numbers.</h2>
+    <a href="insights-en.html#aquisicao" class="inline-link">Read the acquisition guide</a></div>
+    <div class="accordion">
+    <details open><summary>How does the calculation work?<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></summary><div class="answer"><p>Add net first and repeat sales. Deduct variable costs and the spend to acquire the group. Divide by the number of new customers.</p><p>In the example, R$24,000 plus R$6,000, less R$18,000 in variable costs and R$8,000 in acquisition spend, leaves R$4,000 for 100 customers. That is R$40 per customer before fixed costs.</p></div></details>
+    <details><summary>What goes into sales and costs?<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></summary><div class="answer"><p>Use paid orders after discounts, cancellations, returns and sales taxes. Include product, packaging, payment fees, commissions and shipping subsidies across all orders as variable costs. Count each item only once.</p></div></details>
+    <details><summary>What does a negative margin mean?<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></summary><div class="answer"><p>The group has yet to cover acquisition and variable costs in this window. Check that everyone had 90 days to place another order and compare similar products and channels. A percentage is undefined when net sales are zero.</p></div></details>
+    </div>
+  </section>
+  <section class="ds-wrap end-block">
+      <h2 class="ds-heading">Which campaigns attract customers who come back?</h2><a href="contato-en.html?tema=midia" class="ds-action">Discuss acquisition</a>
+    </section>
+</main>
+<footer class="foot">
+    <div class="ds-wrap">
+      <div class="foot-grid">
+        <div><a class="brand" href="index-en.html" aria-label="Ascensão Company, home"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a></div>
+        <div><p class="mono">Services</p><a href="servicos-en.html#economia-real">Real economy businesses</a><a href="servicos-en.html#crescimento">DTC growth</a><a href="servicos-en.html#commerce">E-commerce</a><a href="servicos-en.html#engenharia">Engineering and AI</a><a href="servicos-en.html">All services</a></div><div><p class="mono">Ascensão</p><a href="metodo-en.html">How we work</a><a href="index-en.html#diferenciais">Why Ascensão</a><a href="metodo-en.html#entrega">Handover and support</a><a href="contato-en.html">Contact</a></div><div><p class="mono">Resources</p><a href="ia-en.html">AI in action</a><a href="margem-en.html">Margin calculator</a><a href="insights-en.html">Insights</a><a href="index-en.html#ecossistema">Ecosystem</a><a href="index-en.html#perguntas">FAQs</a></div><div><p class="mono">Get in touch</p><a href="mailto:contato@ascensaocompany.com.br">contato@ascensaocompany.com.br</a><a href="https://wa.me/5533997009971">WhatsApp</a><a href="contato-en.html?tema=diagnostico">Request an assessment</a></div>
+      </div>
+      <div class="foot-line"><small>© <span data-year>2026</span> Ascensão Company</small>
+        <a href="privacidade-en.html">Privacy</a>
+        <div class="theme-options enhance" role="group" aria-label="Appearance">
+    <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg></button>
+    <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg></button>
+    <button type="button" data-theme-choice="system" aria-pressed="true" title="Use system theme"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-system"><rect x="2" y="3.5" width="20" height="14" rx="2"/><path d="M12 17.5v3M8 20.5h8"/></svg>System</button>
+  </div>
+        <a href="#topo">Back to top</a>
+      </div>
+    </div>
+  </footer>
+<svg class="prism-defs" aria-hidden="true" focusable="false" width="0" height="0">
+ <defs>
+  <filter id="prism-wide" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="7.5 3" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-20" result="left"/>
+   <feOffset in="soft" dx="20" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+  <filter id="prism-small" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="4 2" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-9" result="left"/>
+   <feOffset in="soft" dx="9" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+ </defs>
+</svg>
+<div class="page-prism" aria-hidden="true"></div>
+</body>
+</html>

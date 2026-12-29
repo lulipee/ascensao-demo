@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<script data-appearance>;(()=>{"use strict";const c=document.documentElement;c.classList.add("js");const i=document.querySelector('meta[name="theme-color"]');const r=window.matchMedia("(prefers-color-scheme: dark)");const s="ascensao.tiago.tema";let t="system";function a(){const e=t==="system"?r.matches:t==="dark";c.dataset.theme=e?"dark":"light";i.content=e?"#0e0e11":"#ffffff";const o=document.getElementById("theme-toggle");if(!o)return;o.setAttribute("aria-checked",String(e));o.title=e?o.dataset.light:o.dataset.dark;for(const d of document.querySelectorAll("[data-theme-choice]")){d.setAttribute("aria-pressed",String(d.dataset.themeChoice===t))}}function n(){try{const e=localStorage.getItem(s);t=e==="dark"||e==="light"?e:"system"}catch{}a()}n();document.addEventListener("DOMContentLoaded",a,{once:true});window.addEventListener("routeupdate",a);window.addEventListener("pageshow",e=>{if(e.persisted)n()});window.addEventListener("storage",e=>{if(e.key===s||e.key===null)n()});r.addEventListener("change",()=>{if(t==="system")a()});document.addEventListener("click",e=>{const o=e.target.closest("#theme-toggle,[data-theme-choice]");if(!o)return;t=o.dataset.themeChoice||(c.dataset.theme==="dark"?"light":"dark");try{if(t==="system")localStorage.removeItem(s);else localStorage.setItem(s,t)}catch{}a()})})();</script>
+<title>Insights de vendas e atendimento | Ascensão</title>
+<meta name="description" content="Guias de mercado, performance web, busca com IA, aquisição e atendimento. Veja como medir a ocupação de uma clínica.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascensão">
+<meta property="og:title" content="Insights de vendas e atendimento | Ascensão">
+<meta property="og:description" content="Guias de mercado, performance web, busca com IA, aquisição e atendimento. Veja como medir a ocupação de uma clínica.">
+<meta property="og:locale" content="pt_BR">
+<link rel="alternate" hreflang="pt-BR" href="insights.html">
+<link rel="alternate" hreflang="en" href="insights-en.html">
+<link rel="icon" href="assets/ascensao.png" type="image/png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/alfinet.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/editorial.css">
+<link rel="stylesheet" href="assets/tema.css">
+<link rel="stylesheet" href="assets/prisma.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-ds="alfinet" class="p-insights">
+<a href="#principal" class="skip">Pular para o conteúdo</a>
+   <div class="notice" id="topo"><span>Quanto sobra por cliente em 90 dias?</span><a href="margem.html">Simular margem</a></div>
+   <header class="mast">
+    <div class="ds-wrap mast-grid">
+      <a class="brand" href="index.html" aria-label="Ascensão Company, início"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a>
+      <div class="mainmenu" id="nav">
+        <nav aria-label="Principal" class="menu-links">
+          <div class="services-trigger">
+            <button type="button" id="menu-services" class="enhance" aria-expanded="false" aria-controls="services-menu">Serviços<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-chevron"><path d="m6 9 6 6 6-6"/></svg></button>
+            <noscript><a href="servicos.html">Serviços</a></noscript>
+            <div id="services-menu" class="mega" hidden>
+    <div class="ds-wrap">
+      <div class="mega-grid">
+        <div>
+          <a class="mega-name" href="servicos.html#economia-real">Empresas da economia real</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-economia-real" aria-label="Opções de Empresas da economia real"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-economia-real"><a href="servicos.html#hospitais">Hospitais</a><a href="servicos.html#clinicas">Clínicas</a><a href="servicos.html#lojas-fisicas">Lojas físicas</a><a href="servicos.html#servicos-em-campo">Serviços em campo</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos.html#crescimento">Crescimento DTC</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-crescimento" aria-label="Opções de Crescimento DTC"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-crescimento"><a href="servicos.html#midia">Estratégia e compra de mídia</a><a href="servicos.html#mercado">Inteligência de mercado</a><a href="servicos.html#criativos">Criação de campanhas e UGC</a><a href="servicos.html#crm">CRM e retenção</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos.html#commerce">E-commerce</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-commerce" aria-label="Opções de E-commerce"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-commerce"><a href="servicos.html#loja">Design, loja e migração</a><a href="servicos.html#performance">Performance e SEO técnico</a><a href="servicos.html#conversao">Conversão e checkout</a><a href="servicos.html#integracoes">Integrações e canais de venda</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos.html#engenharia">Engenharia e IA</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-engenharia" aria-label="Opções de Engenharia e IA"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-engenharia"><a href="servicos.html#venda">Venda assistida por IA</a><a href="servicos.html#agentes">Agentes e automação</a><a href="servicos.html#visibilidade">Visibilidade em buscas com IA</a><a href="servicos.html#fde">Engenharia embarcada</a></div>
+        </div>
+      </div>
+      <div class="mega-end"><a href="servicos.html" class="inline-link">Ver todos os serviços</a>
+        <a href="margem.html" class="inline-link">Simulador de margem</a></div>
+    </div>
+  </div>
+          </div>
+          <a href="index.html#vitrine">Performance</a>
+<a href="ia.html">IA na prática</a>
+<a href="index.html#diferenciais">Diferenciais</a>
+<a href="index.html#ecossistema">Ecossistema</a>
+<a href="metodo.html">Método</a>
+<a href="insights.html" aria-current="page">Insights</a>
+          <a href="margem.html" class="narrow-only">Simulador de margem</a>
+          <a href="contato.html" class="narrow-only">Falar com especialista</a>
+        </nav>
+        <div class="narrow-only"><nav class="languages" aria-label="Idioma"><a data-locale="pt" lang="pt-BR" href="insights.html" hreflang="pt-BR" aria-label="Português" aria-current="true">PT</a><a data-locale="en" lang="en" href="insights-en.html" hreflang="en" aria-label="English" >EN</a></nav></div>
+      </div>
+      <div class="mast-tools">
+        <nav class="languages" aria-label="Idioma"><a data-locale="pt" lang="pt-BR" href="insights.html" hreflang="pt-BR" aria-label="Português" aria-current="true">PT</a><a data-locale="en" lang="en" href="insights-en.html" hreflang="en" aria-label="English" >EN</a></nav>
+        <button type="button" class="theme-toggle enhance" id="theme-toggle" role="switch" aria-checked="false"
+    aria-label="Modo escuro" data-light="Ativar modo claro" data-dark="Ativar modo escuro">
+    <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg>
+  </button>
+        <a class="ds-action" data-variant="header" href="contato.html"><span class="wide-text">Falar com especialista</span><span class="small-text">Contato</span></a>
+        <button type="button" aria-controls="nav" aria-expanded="false" id="nav-button" aria-label="Abrir menu"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-menu"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-close"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+   </header>
+<main id="principal" tabindex="-1">
+<section class="ds-wrap read-index" id="guias">
+    <p class="ds-label ">Insights</p>
+    <h1 class="page-title">Inteligência para vendas e atendimento.</h1>
+    <nav class="guide-menu" aria-label="Guias">
+      <a href="#mercado" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/><path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/><circle cx="12" cy="12" r="10"/></svg></span>
+        <span class="mono">Mercado</span><h2>A loja cresceu. E a categoria?</h2><span class="inline-link">Ler guia</span></a><a href="#velocidade" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></span>
+        <span class="mono">Performance web</span><h2>Por que a loja demora a abrir no celular?</h2><span class="inline-link">Ler guia</span></a><a href="#busca-ia" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M4 6h.01"/><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"/><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"/><path d="M12 18h.01"/><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg></span>
+        <span class="mono">Visibilidade em IA</span><h2>A IA recomenda a sua marca ou só cita o site?</h2><span class="inline-link">Ler guia</span></a><a href="#aquisicao" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></svg></span>
+        <span class="mono">Aquisição</span><h2>Qual campanha trouxe o melhor cliente?</h2><span class="inline-link">Ler guia</span></a><a href="#catalogo" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>
+        <span class="mono">Venda assistida</span><h2>Duas tabelas de tamanho. Qual vale?</h2><span class="inline-link">Ler guia</span></a><a href="#agenda" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg></span>
+        <span class="mono">Economia real</span><h2>Quantos horários viraram atendimentos?</h2><span class="inline-link">Ler guia</span></a><a href="#autonomia" class="guide-link"><span class="guide-icon"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg></span>
+        <span class="mono">Engenharia</span><h2>Sua equipe consegue assumir a operação?</h2><span class="inline-link">Ler guia</span></a>
+    </nav>
+ </section>
+ <article id="mercado" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Mercado</p>
+    <h2 class="sub-title">A loja cresceu. E a categoria?</h2><p class="item-desc">O tráfego pode subir enquanto a marca perde espaço. Para distinguir os dois movimentos, comece pela escolha de quem entra na comparação.</p>
+     <a href="index.html?painel=mercado#vitrine" class="inline-link">Explorar o painel</a>
+   </div>
+   <div class="reading">
+     <section><h3>Compare o mesmo mercado</h3><p>Fixe a lista de concorrentes, o país, o dispositivo e o período. Se a loja vende em nichos diferentes, escolha uma categoria por vez. A entrada de um grande marketplace no mês seguinte mudaria o total mesmo sem uma única visita nova.</p></section><section><h3>Calcule quanto do tráfego chegou à loja</h3><p>No exemplo do painel, a marca recebe 186 mil de 1,5 milhão de visitas. A participação é de 12,4%. No período anterior, eram 150 mil em 1,35 milhão, cerca de 11,1%. A marca ganhou 1,3 ponto percentual. Os volumes são simulados.</p></section><section><h3>Descubra a origem do ganho</h3><p>Na simulação, a busca orgânica traz 42% das visitas. Separe pesquisas pela marca de buscas por uma solução. O primeiro grupo pode refletir outra campanha. O segundo ajuda a identificar páginas que estão atraindo pessoas novas.</p></section><section><h3>Valide com pedidos</h3><p>Compare estimativas obtidas pela mesma metodologia. Depois consulte os dados próprios da loja. Confira se as páginas que ganharam tráfego também geraram pedidos aprovados e margem antes de aumentar o investimento.</p></section>
+     <div class="ds-actions"><a href="servicos.html#mercado" class="ds-action">Inteligência de mercado</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article><article id="velocidade" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Performance web</p>
+    <h2 class="sub-title">Por que a loja demora a abrir no celular?</h2><p class="item-desc">Comece pela página que recebe o clique do anúncio. Uma média da loja inteira pode esconder uma página lenta no celular.</p>
+     <a href="index.html?painel=loja#vitrine" class="inline-link">Explorar o painel</a>
+   </div>
+   <div class="reading">
+     <section><h3>Veja quando o conteúdo principal aparece</h3><p>O LCP mede o tempo até a exibição do maior elemento de conteúdo visível. No exemplo, a mesma página vai de 1,3 segundo no desktop para 2,8 no celular. Investigue o tempo de resposta do servidor e a ordem em que os arquivos chegam.</p></section><section><h3>Teste o primeiro toque e os seguintes</h3><p>O INP acompanha o intervalo entre uma interação e a próxima pintura da tela. Teste abrir o menu, mudar uma opção e adicionar ao carrinho. Registre em quais ações a interface demora a confirmar o que o cliente fez.</p></section><section><h3>Observe se os elementos se movem</h3><p>O CLS indica quanto o conteúdo muda de posição de forma inesperada. Um aviso de frete que surge acima do botão no último instante pode deslocar o alvo do toque. Reserve o espaço antes de carregar a informação.</p></section><section><h3>Repita em condições comparáveis</h3><p>Use testes controlados para localizar a causa. Depois confira a experiência de visitantes reais por dispositivo, observando o percentil 75. Compare também pedidos por sessão e erros no checkout para entender o efeito comercial.</p></section>
+     <div class="ds-actions"><a href="servicos.html#performance" class="ds-action">Performance e SEO técnico</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article><article id="busca-ia" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Visibilidade em IA</p>
+    <h2 class="sub-title">A IA recomenda a sua marca ou só cita o site?</h2><p class="item-desc">Uma página pode servir de fonte para uma resposta que recomenda outra empresa. Vale acompanhar essas situações em separado.</p>
+     <a href="index.html?painel=busca#vitrine" class="inline-link">Explorar o painel</a>
+   </div>
+   <div class="reading">
+     <section><h3>Reúna perguntas de compra</h3><p>Separe perguntas de descoberta, como “quais marcas atendem à minha necessidade?”, de perguntas de comparação, como “qual oferece a melhor garantia?”. Use dúvidas recorrentes do atendimento sem incluir informações pessoais.</p></section><section><h3>Separe as formas de presença</h3><p>Para cada resposta, registre se a marca apareceu, se foi a primeira opção e se uma página do seu domínio foi citada. No exemplo simulado, 68 de 100 respostas mencionam a marca. Em 24, ela é a primeira recomendação. A contagem de fontes segue outro critério.</p></section><section><h3>Investigue a diferença</h3><p>Na comparação entre alternativas, a presença cai para 51 de 100 respostas. Revise as perguntas em que a marca desaparece. Confira se a página de garantia, a tabela de medidas ou a política de troca resolvem a dúvida com clareza.</p></section><section><h3>Teste de novo</h3><p>Mantenha idioma, região, conjunto de perguntas e condições de consulta. Repita em várias rodadas e guarde as respostas e fontes. A frequência de menção descreve essa amostra. Para avaliar vendas, consulte visitas e pedidos que a loja consegue atribuir.</p></section>
+     <div class="ds-actions"><a href="servicos.html#visibilidade" class="ds-action">Visibilidade em IA</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article><article id="aquisicao" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Aquisição</p>
+    <h2 class="sub-title">Qual campanha trouxe o melhor cliente?</h2><p class="item-desc">Dois anúncios podem ter o mesmo custo por pedido e resultados bem diferentes depois que passam as trocas e chegam as recompras.</p>
+     <a href="index.html?painel=midia#vitrine" class="inline-link">Explorar o painel</a>
+   </div>
+   <div class="reading">
+     <section><h3>Leia o custo por pedido</h3><p>No painel de mídia, R$ 24.740 em anúncios geram 632 pedidos atribuídos em 30 dias. A média é de R$ 39,15 por pedido. O cálculo inclui quem já comprava na loja. Para entender o custo de conquistar um novo cliente, separe a primeira compra das demais. Os valores são simulados.</p></section><section><h3>Comece pelo primeiro pedido pago</h3><p>Escolha um período de entrada, como o mês de março. Identifique quem comprou pela primeira vez e associe cada pessoa à campanha de origem usando uma regra única. Mantenha as vendas sem origem em um grupo separado. Redistribuí-las entre campanhas esconde falhas de rastreamento.</p></section><section><h3>Dê o mesmo tempo para todos</h3><p>Uma pessoa que comprou em 31 de março precisa dos mesmos 90 dias de observação que alguém que comprou no dia 1º. Acompanhe recompras por pessoa, inclusive as que vieram por e-mail ou acesso direto. Separe os clientes que já completaram a janela dos que ainda estão nela.</p></section><section><h3>Subtraia os custos que acompanharam a venda</h3><p>Considere vendas líquidas, produto, comissão, frete subsidiado, taxas, embalagem e aquisição. Confira estornos e evite registrar uma devolução duas vezes. Divida a contribuição do grupo pelo número de novos clientes, incluindo aqueles que só compraram uma vez.</p></section><section><h3>Leia o resultado por produto</h3><p>Se uma campanha trouxe compradores de um item de reposição e a outra vendeu um produto durável, a frequência de compra pode explicar a diferença. Compare categorias e promoções semelhantes antes de mudar a verba. Para ciclos longos, repita a análise em uma janela maior.</p></section>
+     <div class="ds-actions"><a href="margem.html" class="ds-action">Simular minha margem</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article><article id="catalogo" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Venda assistida</p>
+    <h2 class="sub-title">Duas tabelas de tamanho. Qual vale?</h2><p class="item-desc">Quando a ficha da loja e a do fabricante discordam, o vendedor precisa saber de onde veio cada número.</p>
+     
+   </div>
+   <div class="reading">
+     <section><h3>Registre a pergunta com a variação exata</h3><p>No exemplo de calçados, a medida do pé é 26 cm. Confirme o modelo, a coleção e a escala de numeração usada em cada ficha. Comprimento da palmilha e medida do pé são campos diferentes. A primeira revisão é verificar se as tabelas falam da mesma coisa.</p></section><section><h3>Mostre as duas fontes na mesma tela</h3><p>Se uma tabela indica 39 e a outra 40, o vendedor recebe os números, as versões e a dúvida original. A indicação fica pendente. O responsável pelo catálogo verifica qual ficha foi aprovada para aquela variação e quando ela entrou em vigor.</p></section><section><h3>Transforme a correção em um teste</h3><p>Salve o cenário sem dados pessoais. Na próxima atualização, repita três consultas. Primeiro, com a tabela corrigida. Depois, sem a medida. Por fim, com uma versão antiga. Confira se o sistema recomenda, pede informação ou chama o responsável em cada situação.</p></section><section><h3>Acompanhe o que aconteceu com a compra</h3><p>Vincule a conversa ao pedido pago ou registre a razão de perda. Separe dúvida técnica de indisponibilidade, frete ou preço. Se a resposta foi correta e o item estava esgotado, o próximo trabalho está no estoque.</p></section>
+     <div class="ds-actions"><a href="ia.html#corrida" class="ds-action">Testar as três condições</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article><article id="agenda" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Economia real</p>
+    <h2 class="sub-title">Quantos horários viraram atendimentos?</h2><p class="item-desc">Uma clínica reservou 84% dos horários da semana e usou 72% da capacidade. Os dois números estão certos. A diferença ajuda a decidir o que a recepção pode testar.</p>
+     
+   </div>
+   <div class="reading">
+     <section><h3>Conte os horários disponíveis</h3><p>No exemplo fictício da página inicial, a clínica oferece 50 horários de mesma duração. A equipe já descontou os intervalos e os bloqueios da agenda. Se as consultas tiverem durações diferentes, faça a comparação em horas.</p></section><section><h3>Separe a reserva do comparecimento</h3><p>Dos 50 horários, 42 tinham reserva e 36 resultaram em atendimento. Divida cada número pelos mesmos 50 horários. A ocupação prevista foi de 84% e o uso efetivo, de 72%.</p></section><section><h3>Descubra quando a vaga ficou livre</h3><p>Dos 6 horários reservados que ficaram vazios, quatro tiveram cancelamento com antecedência e dois ficaram sem comparecimento. Nos quatro primeiros, vale investigar quando a recepção soube da vaga e quanto tempo levou para consultar a lista de espera.</p></section><section><h3>Teste uma mudança por vez</h3><p>Em um turno, avise a recepção assim que a agenda liberar um horário. Compare com turnos equivalentes. Conte quantas vagas foram oferecidas de novo, quantas foram reservadas e em quantas houve atendimento. Uma vaga remarcada entra uma única vez na capacidade.</p></section>
+     <div class="ds-actions"><a href="servicos.html#clinicas" class="ds-action">Ver a agenda da clínica</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article><article id="autonomia" class="ds-wrap ds-section article-grid">
+   <div class="article-lead"><p class="ds-label ">Insights &nbsp; / &nbsp; Engenharia</p>
+    <h2 class="sub-title">Sua equipe consegue assumir a operação?</h2><p class="item-desc">Um ensaio de transferência revela quais decisões, acessos e instruções ainda dependem de quem implantou o projeto.</p>
+     
+   </div>
+   <div class="reading">
+     <section><h3>Escolha uma regra que muda com frequência</h3><p>Use um ambiente de teste e um pedido fictício. Peça à pessoa responsável pelo atendimento que altere o prazo para retornar ao cliente quando um rastreio atrasa. Ela deve encontrar a regra, saber quem aprova, publicar a mudança e mostrar como desfazer.</p></section><section><h3>Simule uma falha sem afetar compradores</h3><p>Faça a consulta de entrega retornar sem previsão no ambiente de teste. A equipe deve identificar a falha, interromper mensagens automáticas, abrir uma tarefa para a logística e continuar atendendo manualmente. Verifique se a retomada evita avisos duplicados.</p></section><section><h3>Abra a conta mensal</h3><p>Peça ao responsável para localizar a cobrança de cada serviço e identificar o que varia com o volume. Confira se a marca controla os acessos administrativos, os alertas de orçamento e a exportação dos dados. Registre o contato de suporte de cada fornecedor.</p></section><section><h3>Repita sem ajuda de quem implantou</h3><p>Outra pessoa do turno deve conseguir executar o procedimento com o roteiro. Cada intervenção do engenheiro indica uma instrução, permissão ou ferramenta que ainda falta. Corrija e repita antes de decidir qual suporte continua necessário.</p></section>
+     <div class="ds-actions"><a href="metodo.html#entrega" class="ds-action">Conhecer a entrega</a><a href="#guias" class="inline-link">Voltar aos guias</a></div>
+   </div>
+ </article>
+ <section class="ds-wrap end-block">
+      <h2 class="ds-heading">O que a sua equipe precisa medir?</h2><a href="contato.html?tema=diagnostico" class="ds-action">Solicitar diagnóstico</a>
+    </section>
+</main>
+<footer class="foot">
+    <div class="ds-wrap">
+      <div class="foot-grid">
+        <div><a class="brand" href="index.html" aria-label="Ascensão Company, início"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a></div>
+        <div><p class="mono">Serviços</p><a href="servicos.html#economia-real">Empresas da economia real</a><a href="servicos.html#crescimento">Crescimento DTC</a><a href="servicos.html#commerce">E-commerce</a><a href="servicos.html#engenharia">Engenharia e IA</a><a href="servicos.html">Todos os serviços</a></div><div><p class="mono">Ascensão</p><a href="metodo.html">Como trabalhamos</a><a href="index.html#diferenciais">Diferenciais</a><a href="metodo.html#entrega">Transferência e suporte</a><a href="contato.html">Contato</a></div><div><p class="mono">Recursos</p><a href="ia.html">IA na prática</a><a href="margem.html">Simulador de margem</a><a href="insights.html">Insights</a><a href="index.html#ecossistema">Ecossistema</a><a href="index.html#perguntas">Perguntas frequentes</a></div><div><p class="mono">Fale com a gente</p><a href="mailto:contato@ascensaocompany.com.br">contato@ascensaocompany.com.br</a><a href="https://wa.me/5533997009971">WhatsApp</a><a href="contato.html?tema=diagnostico">Solicitar diagnóstico</a></div>
+      </div>
+      <div class="foot-line"><small>© <span data-year>2026</span> Ascensão Company</small>
+        <a href="privacidade.html">Privacidade</a>
+        <div class="theme-options enhance" role="group" aria-label="Aparência">
+    <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Tema claro" title="Tema claro"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg></button>
+    <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Tema escuro" title="Tema escuro"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg></button>
+    <button type="button" data-theme-choice="system" aria-pressed="true" title="Seguir o tema do sistema"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-system"><rect x="2" y="3.5" width="20" height="14" rx="2"/><path d="M12 17.5v3M8 20.5h8"/></svg>Sistema</button>
+  </div>
+        <a href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+<svg class="prism-defs" aria-hidden="true" focusable="false" width="0" height="0">
+ <defs>
+  <filter id="prism-wide" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="7.5 3" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-20" result="left"/>
+   <feOffset in="soft" dx="20" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+  <filter id="prism-small" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="4 2" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-9" result="left"/>
+   <feOffset in="soft" dx="9" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+ </defs>
+</svg>
+<div class="page-prism" aria-hidden="true"></div>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<script data-appearance>;(()=>{"use strict";const c=document.documentElement;c.classList.add("js");const i=document.querySelector('meta[name="theme-color"]');const r=window.matchMedia("(prefers-color-scheme: dark)");const s="ascensao.tiago.tema";let t="system";function a(){const e=t==="system"?r.matches:t==="dark";c.dataset.theme=e?"dark":"light";i.content=e?"#0e0e11":"#ffffff";const o=document.getElementById("theme-toggle");if(!o)return;o.setAttribute("aria-checked",String(e));o.title=e?o.dataset.light:o.dataset.dark;for(const d of document.querySelectorAll("[data-theme-choice]")){d.setAttribute("aria-pressed",String(d.dataset.themeChoice===t))}}function n(){try{const e=localStorage.getItem(s);t=e==="dark"||e==="light"?e:"system"}catch{}a()}n();document.addEventListener("DOMContentLoaded",a,{once:true});window.addEventListener("routeupdate",a);window.addEventListener("pageshow",e=>{if(e.persisted)n()});window.addEventListener("storage",e=>{if(e.key===s||e.key===null)n()});r.addEventListener("change",()=>{if(t==="system")a()});document.addEventListener("click",e=>{const o=e.target.closest("#theme-toggle,[data-theme-choice]");if(!o)return;t=o.dataset.themeChoice||(c.dataset.theme==="dark"?"light":"dark");try{if(t==="system")localStorage.removeItem(s);else localStorage.setItem(s,t)}catch{}a()})})();</script>
+<title>Simulador de margem por cliente | Ascensão</title>
+<meta name="description" content="Estime a contribuição por novo comprador nos primeiros 90 dias, considerando recompra, aquisição e custos variáveis.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascensão">
+<meta property="og:title" content="Simulador de margem por cliente | Ascensão">
+<meta property="og:description" content="Estime a contribuição por novo comprador nos primeiros 90 dias, considerando recompra, aquisição e custos variáveis.">
+<meta property="og:locale" content="pt_BR">
+<link rel="alternate" hreflang="pt-BR" href="margem.html">
+<link rel="alternate" hreflang="en" href="margem-en.html">
+<link rel="icon" href="assets/ascensao.png" type="image/png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/alfinet.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/editorial.css">
+<link rel="stylesheet" href="assets/tema.css">
+<link rel="stylesheet" href="assets/prisma.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-ds="alfinet" class="p-margem">
+<a href="#principal" class="skip">Pular para o conteúdo</a>
+   <div class="notice" id="topo"><span>Veja como a IA trata uma exceção na venda.</span><a href="ia.html">Abrir demonstração</a></div>
+   <header class="mast">
+    <div class="ds-wrap mast-grid">
+      <a class="brand" href="index.html" aria-label="Ascensão Company, início"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a>
+      <div class="mainmenu" id="nav">
+        <nav aria-label="Principal" class="menu-links">
+          <div class="services-trigger">
+            <button type="button" id="menu-services" class="enhance" aria-expanded="false" aria-controls="services-menu">Serviços<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-chevron"><path d="m6 9 6 6 6-6"/></svg></button>
+            <noscript><a href="servicos.html">Serviços</a></noscript>
+            <div id="services-menu" class="mega" hidden>
+    <div class="ds-wrap">
+      <div class="mega-grid">
+        <div>
+          <a class="mega-name" href="servicos.html#economia-real">Empresas da economia real</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-economia-real" aria-label="Opções de Empresas da economia real"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-economia-real"><a href="servicos.html#hospitais">Hospitais</a><a href="servicos.html#clinicas">Clínicas</a><a href="servicos.html#lojas-fisicas">Lojas físicas</a><a href="servicos.html#servicos-em-campo">Serviços em campo</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos.html#crescimento">Crescimento DTC</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-crescimento" aria-label="Opções de Crescimento DTC"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-crescimento"><a href="servicos.html#midia">Estratégia e compra de mídia</a><a href="servicos.html#mercado">Inteligência de mercado</a><a href="servicos.html#criativos">Criação de campanhas e UGC</a><a href="servicos.html#crm">CRM e retenção</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos.html#commerce">E-commerce</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-commerce" aria-label="Opções de E-commerce"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-commerce"><a href="servicos.html#loja">Design, loja e migração</a><a href="servicos.html#performance">Performance e SEO técnico</a><a href="servicos.html#conversao">Conversão e checkout</a><a href="servicos.html#integracoes">Integrações e canais de venda</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos.html#engenharia">Engenharia e IA</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-engenharia" aria-label="Opções de Engenharia e IA"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-engenharia"><a href="servicos.html#venda">Venda assistida por IA</a><a href="servicos.html#agentes">Agentes e automação</a><a href="servicos.html#visibilidade">Visibilidade em buscas com IA</a><a href="servicos.html#fde">Engenharia embarcada</a></div>
+        </div>
+      </div>
+      <div class="mega-end"><a href="servicos.html" class="inline-link">Ver todos os serviços</a>
+        <a href="margem.html" class="inline-link">Simulador de margem</a></div>
+    </div>
+  </div>
+          </div>
+          <a href="index.html#vitrine">Performance</a>
+<a href="ia.html">IA na prática</a>
+<a href="index.html#diferenciais">Diferenciais</a>
+<a href="index.html#ecossistema">Ecossistema</a>
+<a href="metodo.html">Método</a>
+<a href="insights.html">Insights</a>
+          <a href="margem.html" class="narrow-only">Simulador de margem</a>
+          <a href="contato.html" class="narrow-only">Falar com especialista</a>
+        </nav>
+        <div class="narrow-only"><nav class="languages" aria-label="Idioma"><a data-locale="pt" lang="pt-BR" href="margem.html" hreflang="pt-BR" aria-label="Português" aria-current="true">PT</a><a data-locale="en" lang="en" href="margem-en.html" hreflang="en" aria-label="English" >EN</a></nav></div>
+      </div>
+      <div class="mast-tools">
+        <nav class="languages" aria-label="Idioma"><a data-locale="pt" lang="pt-BR" href="margem.html" hreflang="pt-BR" aria-label="Português" aria-current="true">PT</a><a data-locale="en" lang="en" href="margem-en.html" hreflang="en" aria-label="English" >EN</a></nav>
+        <button type="button" class="theme-toggle enhance" id="theme-toggle" role="switch" aria-checked="false"
+    aria-label="Modo escuro" data-light="Ativar modo claro" data-dark="Ativar modo escuro">
+    <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg>
+  </button>
+        <a class="ds-action" data-variant="header" href="contato.html"><span class="wide-text">Falar com especialista</span><span class="small-text">Contato</span></a>
+        <button type="button" aria-controls="nav" aria-expanded="false" id="nav-button" aria-label="Abrir menu"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-menu"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-close"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+   </header>
+<main id="principal" tabindex="-1">
+<section class="ds-wrap intro page-intro">
+   <p class="ds-label ">Simulador &nbsp; / &nbsp; Margem de contribuição</p>
+   <h1 class="ds-title">Quanto sobra por cliente em 90 dias?</h1>
+   <p class="lead">Use os valores totais de um grupo de novos compradores. Inclua as recompras de cada um nos 90 dias a partir do primeiro pedido. Os números iniciais são um exemplo.</p>
+  </section>
+  <section class="ds-wrap calculator" data-calculator aria-label="Simulador de margem">
+   <noscript>Ative o JavaScript para calcular com os seus dados. A fórmula está abaixo.</noscript>
+   <div class="cols enhance">
+    <form class="ds-form calc-form" autocomplete="off" novalidate>
+      <div class="calc-heading"><h2>Dados do grupo</h2>
+       <button type="reset" class="inline-link">Restaurar exemplo</button>
+      </div>
+      <div class="entry">
+        <label for="c-n">Novos compradores</label>
+        <div class="number-input">
+         <input class="ds-field" type="text" maxlength="18" id="c-n" data-amount="n" inputmode="numeric" value="100" aria-describedby="calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-inicial">Vendas líquidas na primeira compra</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-inicial" data-amount="inicial" inputmode="decimal" value="24000" aria-describedby="currency calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-volta">Vendas líquidas em recompras</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-volta" data-amount="volta" inputmode="decimal" value="6000" aria-describedby="currency calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-variaveis">Custos variáveis dos pedidos</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-variaveis" data-amount="variaveis" inputmode="decimal" value="18000" aria-describedby="currency calc-error" required>
+        </div>
+       </div><div class="entry">
+        <label for="c-investido">Investimento em aquisição</label>
+        <div class="number-input"><span aria-hidden="true">R$</span>
+         <input class="ds-field" type="text" maxlength="18" id="c-investido" data-amount="investido" inputmode="decimal" value="8000" aria-describedby="currency calc-error" required>
+        </div>
+       </div>
+      <p id="calc-error" role="alert"></p>
+      <p class="small" id="currency">Valores em reais. Este cálculo acontece apenas no seu navegador.</p>
+    </form>
+    <div class="estimate">
+     <div aria-live="polite" aria-atomic="true">
+      <p class="ds-label ">Contribuição por novo cliente</p>
+      <output class="amount" data-result="pessoa">—</output>
+      <p class="small">Após a aquisição e antes dos custos fixos.</p>
+      <dl>
+        <div><dt>Vendas líquidas em 90 dias</dt><dd data-result="liquido">—</dd></div><div><dt>Custo de aquisição por cliente</dt><dd data-result="cac">—</dd></div><div><dt>Contribuição total do grupo</dt><dd data-result="total">—</dd></div><div><dt>Margem sobre as vendas líquidas</dt><dd data-result="taxa">—</dd></div>
+      </dl>
+     </div>
+     <div class="ds-actions"><button data-print type="button" class="ds-action">Imprimir resultado</button><a href="#calculo" class="inline-link">Entender a conta</a></div>
+    </div>
+   </div>
+  </section>
+  <section class="ds-wrap ds-section faq" id="calculo">
+    <div><p class="ds-label ">Metodologia</p><h2 class="ds-heading">Por dentro do cálculo.</h2>
+    <a href="insights.html#aquisicao" class="inline-link">Ler o guia de aquisição</a></div>
+    <div class="accordion">
+    <details open><summary>Como a conta funciona?<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></summary><div class="answer"><p>Somamos as vendas líquidas da primeira compra e das recompras. Subtraímos os custos variáveis e o investimento para adquirir o grupo. Dividimos pelo número de compradores novos.</p><p>No exemplo, R$ 24 mil mais R$ 6 mil, menos R$ 18 mil de custos e R$ 8 mil de aquisição, deixam R$ 4 mil para 100 pessoas. São R$ 40 por cliente antes dos custos fixos.</p></div></details>
+    <details><summary>O que entra nas vendas e nos custos?<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></summary><div class="answer"><p>Considere os pedidos pagos depois de descontos, cancelamentos, devoluções e impostos sobre vendas. Nos custos variáveis, some produto, embalagem, taxas de pagamento, comissões e frete subsidiado de todas as compras. Desconte cada item uma única vez.</p></div></details>
+    <details><summary>Como interpretar uma margem negativa?<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></summary><div class="answer"><p>Nessa janela, as vendas do grupo ainda não cobriram aquisição e custos variáveis. Confira se todos tiveram 90 dias para recomprar e compare produtos e canais equivalentes. Com vendas líquidas iguais a zero, a margem percentual fica indefinida.</p></div></details>
+    </div>
+  </section>
+  <section class="ds-wrap end-block">
+      <h2 class="ds-heading">Quais campanhas trazem clientes que voltam?</h2><a href="contato.html?tema=midia" class="ds-action">Falar sobre aquisição</a>
+    </section>
+</main>
+<footer class="foot">
+    <div class="ds-wrap">
+      <div class="foot-grid">
+        <div><a class="brand" href="index.html" aria-label="Ascensão Company, início"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a></div>
+        <div><p class="mono">Serviços</p><a href="servicos.html#economia-real">Empresas da economia real</a><a href="servicos.html#crescimento">Crescimento DTC</a><a href="servicos.html#commerce">E-commerce</a><a href="servicos.html#engenharia">Engenharia e IA</a><a href="servicos.html">Todos os serviços</a></div><div><p class="mono">Ascensão</p><a href="metodo.html">Como trabalhamos</a><a href="index.html#diferenciais">Diferenciais</a><a href="metodo.html#entrega">Transferência e suporte</a><a href="contato.html">Contato</a></div><div><p class="mono">Recursos</p><a href="ia.html">IA na prática</a><a href="margem.html">Simulador de margem</a><a href="insights.html">Insights</a><a href="index.html#ecossistema">Ecossistema</a><a href="index.html#perguntas">Perguntas frequentes</a></div><div><p class="mono">Fale com a gente</p><a href="mailto:contato@ascensaocompany.com.br">contato@ascensaocompany.com.br</a><a href="https://wa.me/5533997009971">WhatsApp</a><a href="contato.html?tema=diagnostico">Solicitar diagnóstico</a></div>
+      </div>
+      <div class="foot-line"><small>© <span data-year>2026</span> Ascensão Company</small>
+        <a href="privacidade.html">Privacidade</a>
+        <div class="theme-options enhance" role="group" aria-label="Aparência">
+    <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Tema claro" title="Tema claro"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg></button>
+    <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Tema escuro" title="Tema escuro"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg></button>
+    <button type="button" data-theme-choice="system" aria-pressed="true" title="Seguir o tema do sistema"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-system"><rect x="2" y="3.5" width="20" height="14" rx="2"/><path d="M12 17.5v3M8 20.5h8"/></svg>Sistema</button>
+  </div>
+        <a href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+<svg class="prism-defs" aria-hidden="true" focusable="false" width="0" height="0">
+ <defs>
+  <filter id="prism-wide" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="7.5 3" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-20" result="left"/>
+   <feOffset in="soft" dx="20" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+  <filter id="prism-small" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="4 2" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-9" result="left"/>
+   <feOffset in="soft" dx="9" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+ </defs>
+</svg>
+<div class="page-prism" aria-hidden="true"></div>
+</body>
+</html>

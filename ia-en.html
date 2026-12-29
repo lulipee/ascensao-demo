@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<script data-appearance>;(()=>{"use strict";const c=document.documentElement;c.classList.add("js");const i=document.querySelector('meta[name="theme-color"]');const r=window.matchMedia("(prefers-color-scheme: dark)");const s="ascensao.tiago.tema";let t="system";function a(){const e=t==="system"?r.matches:t==="dark";c.dataset.theme=e?"dark":"light";i.content=e?"#0e0e11":"#ffffff";const o=document.getElementById("theme-toggle");if(!o)return;o.setAttribute("aria-checked",String(e));o.title=e?o.dataset.light:o.dataset.dark;for(const d of document.querySelectorAll("[data-theme-choice]")){d.setAttribute("aria-pressed",String(d.dataset.themeChoice===t))}}function n(){try{const e=localStorage.getItem(s);t=e==="dark"||e==="light"?e:"system"}catch{}a()}n();document.addEventListener("DOMContentLoaded",a,{once:true});window.addEventListener("routeupdate",a);window.addEventListener("pageshow",e=>{if(e.persisted)n()});window.addEventListener("storage",e=>{if(e.key===s||e.key===null)n()});r.addEventListener("change",()=>{if(t==="system")a()});document.addEventListener("click",e=>{const o=e.target.closest("#theme-toggle,[data-theme-choice]");if(!o)return;t=o.dataset.themeChoice||(c.dataset.theme==="dark"?"light":"dark");try{if(t==="system")localStorage.removeItem(s);else localStorage.setItem(s,t)}catch{}a()})})();</script>
+<title>AI in action | Ascensão</title>
+<meta name="description" content="Try a size recommendation, a repeat purchase campaign and a delivery inquiry using simulated data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascensão">
+<meta property="og:title" content="AI in action | Ascensão">
+<meta property="og:description" content="Try a size recommendation, a repeat purchase campaign and a delivery inquiry using simulated data.">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="pt-BR" href="ia.html">
+<link rel="alternate" hreflang="en" href="ia-en.html">
+<link rel="icon" href="assets/ascensao.png" type="image/png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/alfinet.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/editorial.css">
+<link rel="stylesheet" href="assets/tema.css">
+<link rel="stylesheet" href="assets/prisma.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-ds="alfinet" class="p-ia">
+<a href="#principal" class="skip">Skip to content</a>
+   <div class="notice" id="topo"><span>What does each customer contribute in 90 days?</span><a href="margem-en.html">Calculate margin</a></div>
+   <header class="mast">
+    <div class="ds-wrap mast-grid">
+      <a class="brand" href="index-en.html" aria-label="Ascensão Company, home"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a>
+      <div class="mainmenu" id="nav">
+        <nav aria-label="Main" class="menu-links">
+          <div class="services-trigger">
+            <button type="button" id="menu-services" class="enhance" aria-expanded="false" aria-controls="services-menu">Services<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-chevron"><path d="m6 9 6 6 6-6"/></svg></button>
+            <noscript><a href="servicos-en.html">Services</a></noscript>
+            <div id="services-menu" class="mega" hidden>
+    <div class="ds-wrap">
+      <div class="mega-grid">
+        <div>
+          <a class="mega-name" href="servicos-en.html#economia-real">Real economy businesses</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-economia-real" aria-label="Options for Real economy businesses"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-economia-real"><a href="servicos-en.html#hospitais">Hospitals</a><a href="servicos-en.html#clinicas">Clinics</a><a href="servicos-en.html#lojas-fisicas">Retail stores</a><a href="servicos-en.html#servicos-em-campo">Field services</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos-en.html#crescimento">DTC growth</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-crescimento" aria-label="Options for DTC growth"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-crescimento"><a href="servicos-en.html#midia">Media strategy and buying</a><a href="servicos-en.html#mercado">Market intelligence</a><a href="servicos-en.html#criativos">Campaign creative and UGC</a><a href="servicos-en.html#crm">CRM and retention</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos-en.html#commerce">E-commerce</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-commerce" aria-label="Options for E-commerce"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-commerce"><a href="servicos-en.html#loja">Store design and migration</a><a href="servicos-en.html#performance">Performance and technical SEO</a><a href="servicos-en.html#conversao">Conversion and checkout</a><a href="servicos-en.html#integracoes">Integrations and sales channels</a></div>
+        </div><div>
+          <a class="mega-name" href="servicos-en.html#engenharia">Engineering and AI</a>
+          <button class="mega-reveal" type="button" aria-expanded="false" aria-controls="menu-engenharia" aria-label="Options for Engineering and AI"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-plus"><path d="M5 12h14M12 5v14"/></svg></button>
+          <div class="mega-items" id="menu-engenharia"><a href="servicos-en.html#venda">AI-assisted sales</a><a href="servicos-en.html#agentes">AI agents and automation</a><a href="servicos-en.html#visibilidade">AI search visibility</a><a href="servicos-en.html#fde">Embedded engineering</a></div>
+        </div>
+      </div>
+      <div class="mega-end"><a href="servicos-en.html" class="inline-link">Explore all services</a>
+        <a href="margem-en.html" class="inline-link">Margin calculator</a></div>
+    </div>
+  </div>
+          </div>
+          <a href="index-en.html#vitrine">Performance</a>
+<a href="ia-en.html" aria-current="page">AI in action</a>
+<a href="index-en.html#diferenciais">Why Ascensão</a>
+<a href="index-en.html#ecossistema">Ecosystem</a>
+<a href="metodo-en.html">Method</a>
+<a href="insights-en.html">Insights</a>
+          <a href="margem-en.html" class="narrow-only">Margin calculator</a>
+          <a href="contato-en.html" class="narrow-only">Talk to a specialist</a>
+        </nav>
+        <div class="narrow-only"><nav class="languages" aria-label="Language"><a data-locale="pt" lang="pt-BR" href="ia.html" hreflang="pt-BR" aria-label="Português" >PT</a><a data-locale="en" lang="en" href="ia-en.html" hreflang="en" aria-label="English" aria-current="true">EN</a></nav></div>
+      </div>
+      <div class="mast-tools">
+        <nav class="languages" aria-label="Language"><a data-locale="pt" lang="pt-BR" href="ia.html" hreflang="pt-BR" aria-label="Português" >PT</a><a data-locale="en" lang="en" href="ia-en.html" hreflang="en" aria-label="English" aria-current="true">EN</a></nav>
+        <button type="button" class="theme-toggle enhance" id="theme-toggle" role="switch" aria-checked="false"
+    aria-label="Dark mode" data-light="Switch to light mode" data-dark="Switch to dark mode">
+    <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg>
+  </button>
+        <a class="ds-action" data-variant="header" href="contato-en.html"><span class="wide-text">Talk to a specialist</span><span class="small-text">Contact</span></a>
+        <button type="button" aria-controls="nav" aria-expanded="false" id="nav-button" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-menu"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-close"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+   </header>
+<main id="principal" tabindex="-1">
+<section class="ds-wrap intro page-intro">
+    <p class="ds-label ">AI in action &nbsp; / &nbsp; Simulations</p>
+    <h1 class="ds-title">What does AI do when product specifications conflict?</h1>
+    <p class="lead">Change the conditions in each interaction. See what the system checks, what it suggests and who makes the call. These are fictional scenarios with preset responses.</p>
+    <nav class="jump" aria-label="Choose a demo"><a href="#corrida">Assisted sales</a><a href="#cuidado">Repeat purchases</a><a href="#audio">Post-purchase</a></nav>
+ </section>
+ <div class="ds-wrap labs">
+  <section id="corrida" class="lab cols" aria-labelledby="lab-0" data-lab>
+    <div>
+      <div class="demo-schematic demo-corrida">
+   <div class="backplate" aria-hidden="true"><picture data-element="ar" class="is-current">
+      
+      <source type="image/avif" srcset="assets/images/ar-m.avif 864w, assets/images/ar.avif 1536w" sizes="(max-width:760px) max(520px, 95vw), (max-width:1020px) 580px, 660px">
+      <img src="assets/images/ar.webp" srcset="assets/images/ar-m.webp 864w, assets/images/ar.webp 1536w" sizes="(max-width:760px) max(520px, 95vw), (max-width:1020px) 580px, 660px" width="1536" height="1024" alt="" decoding="async" fetchpriority="high">
+    </picture></div>
+   <div class="flow-card" data-preview="0" >
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span>Chart verified</span></div>
+    <dl><div><dt>Store</dt><dd class="">40</dd></div><div><dt>Manufacturer</dt><dd class="">40</dd></div><div><dt>Suggestion</dt><dd class="good">Review</dd></div></dl>
+   </div><div class="flow-card" data-preview="1" hidden>
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span>Conflicting versions</span></div>
+    <dl><div><dt>Store</dt><dd class="">39</dd></div><div><dt>Manufacturer</dt><dd class="">40</dd></div><div><dt>Suggestion</dt><dd class="attention">On hold</dd></div></dl>
+   </div><div class="flow-card" data-preview="2" hidden>
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span>Stock by location</span></div>
+    <dl><div><dt>Warehouse</dt><dd class="">0 units</dd></div><div><dt>Retail store</dt><dd class="">1 unit</dd></div><div><dt>Reservation</dt><dd class="attention">Confirm</dd></div></dl>
+   </div>
+  </div>
+      <p class="ds-label ">01 &nbsp; / &nbsp; Assisted sales &nbsp; / &nbsp; Footwear</p>
+      <h2 id="lab-0" class="sub-title">“My foot measures 26 cm. What size should I order?”</h2>
+    </div>
+    <div class="decision">
+      <div class="enhance">
+        <p class="ds-label ">Choose a condition</p>
+        <div class="switch" role="group" aria-label="Assisted sales">
+         <button type="button" data-choice="0" aria-pressed="true" aria-controls="corrida-0">Verified chart</button><button type="button" data-choice="1" aria-pressed="false" aria-controls="corrida-1">Conflicting charts</button><button type="button" data-choice="2" aria-pressed="false" aria-controls="corrida-2">Out of stock</button>
+        </div>
+      </div>
+      <div aria-live="polite" class="steps-out">
+        <div id="corrida-0" data-panel="0">
+           <noscript><h3>Verified chart</h3></noscript>
+           <p class="body-copy">The model’s chart assigns Brazilian size 40 to lengths between 25.8 and 26.3 cm. The product page agrees.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Suggest a BR 40 for review</h3>
+             <p class="body-copy">The associate receives the measurement, model and chart. They confirm the recommendation and track whether the customer completes the purchase.</p>
+             <p class="small"><strong>Source</strong>Catalog · Model chart, revision 4</p>
+           </div>
+        </div><div id="corrida-1" data-panel="1">
+           <noscript><h3>Conflicting charts</h3></noscript>
+           <p class="body-copy">The store page suggests 39 while the manufacturer lists 40 for the same measurement. They use different versions.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Hold the recommendation</h3>
+             <p class="body-copy">The associate sees both references. The catalog team verifies the correct version and records the fix before releasing a reply.</p>
+             <p class="small"><strong>Source</strong>Store · Revision 3  /  Manufacturer · Revision 4</p>
+           </div>
+        </div><div id="corrida-2" data-panel="2">
+           <noscript><h3>Out of stock</h3></noscript>
+           <p class="body-copy">The chart confirms a 40, but the distribution center is out of stock. One unit is available at a physical store.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Check store pickup</h3>
+             <p class="body-copy">The associate receives the location and product reference. They confirm the reservation only after checking availability with the store.</p>
+             <p class="small"><strong>Source</strong>Verified chart · Store inventory</p>
+           </div>
+        </div>
+      </div>
+      <button class="ds-action enhance record-cta" type="button" data-open-crm aria-haspopup="dialog" aria-controls="ficha-crm">Try the sales record</button>
+      <div class="demo-links"><a href="servicos-en.html#venda" class="inline-link">AI-assisted sales</a>
+       <a href="#cuidado" class="inline-link">Next demo</a></div>
+    </div>
+   </section><section id="cuidado" class="lab cols" aria-labelledby="lab-1" data-lab>
+    <div>
+      <div class="demo-schematic demo-cuidado">
+   <div class="backplate" aria-hidden="true"><picture data-element="ar" class="is-current">
+      
+      <source type="image/avif" srcset="assets/images/ar-recompra-m.avif 864w, assets/images/ar-recompra.avif 1536w" sizes="(max-width:760px) max(520px, 95vw), (max-width:1020px) 580px, 660px">
+      <img src="assets/images/ar-recompra.webp" srcset="assets/images/ar-recompra-m.webp 864w, assets/images/ar-recompra.webp 1536w" sizes="(max-width:760px) max(520px, 95vw), (max-width:1020px) 580px, 660px" width="1536" height="1024" alt="" decoding="async" loading="lazy">
+    </picture></div>
+   <div class="flow-card" data-preview="0" >
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>Refill due</span></div>
+    <dl><div><dt>Usual cycle</dt><dd class="">45 days</dd></div><div><dt>Last delivery</dt><dd class="">46 days ago</dd></div><div><dt>Outreach</dt><dd class="good">Allowed</dd></div></dl>
+   </div><div class="flow-card" data-preview="1" hidden>
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>New paid order</span></div>
+    <dl><div><dt>Added to list</dt><dd class="">Yesterday</dd></div><div><dt>New order</dt><dd class="">Today</dd></div><div><dt>Campaign</dt><dd class="attention">Remove</dd></div></dl>
+   </div><div class="flow-card" data-preview="2" hidden>
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>Preference updated</span></div>
+    <dl><div><dt>History</dt><dd class="">Available</dd></div><div><dt>Marketing</dt><dd class="">Disabled</dd></div><div><dt>Campaign</dt><dd class="attention">Blocked</dd></div></dl>
+   </div>
+  </div>
+      <p class="ds-label ">02 &nbsp; / &nbsp; Repeat purchases &nbsp; / &nbsp; Beauty</p>
+      <h2 id="lab-1" class="sub-title">“Who can receive a replenishment reminder today?”</h2>
+    </div>
+    <div class="decision">
+      <div class="enhance">
+        <p class="ds-label ">Choose a condition</p>
+        <div class="switch" role="group" aria-label="Repeat purchases">
+         <button type="button" data-choice="0" aria-pressed="true" aria-controls="cuidado-0">Due for a refill</button><button type="button" data-choice="1" aria-pressed="false" aria-controls="cuidado-1">Already ordered</button><button type="button" data-choice="2" aria-pressed="false" aria-controls="cuidado-2">No consent</button>
+        </div>
+      </div>
+      <div aria-live="polite" class="steps-out">
+        <div id="cuidado-0" data-panel="0">
+           <noscript><h3>Due for a refill</h3></noscript>
+           <p class="body-copy">The typical purchase cycle is 45 days. The last order was delivered 46 days ago, with no return. Messaging consent is on file.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Prepare a reminder</h3>
+             <p class="body-copy">The CRM suggests a product and checks contact frequency. The team approves the campaign and compares the contribution of customers who received the offer with that of a reference group.</p>
+             <p class="small"><strong>Source</strong>CRM · Preferences and order history</p>
+           </div>
+        </div><div id="cuidado-1" data-panel="1">
+           <noscript><h3>Already ordered</h3></noscript>
+           <p class="body-copy">The customer entered the replenishment list yesterday, but the store registered a new paid order this morning.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Remove from the campaign</h3>
+             <p class="body-copy">The latest order resets the interval. The CRM records the exclusion so another automation does not repeat the message.</p>
+             <p class="small"><strong>Source</strong>Store · Paid order  /  CRM · Replenishment list</p>
+           </div>
+        </div><div id="cuidado-2" data-panel="2">
+           <noscript><h3>No consent</h3></noscript>
+           <p class="body-copy">The customer opted out of marketing messages after the last delivery.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Block marketing outreach</h3>
+             <p class="body-copy">The system removes the customer from the campaign and updates the source channel. The team can audit the preference record.</p>
+             <p class="small"><strong>Source</strong>CRM · Communication preferences</p>
+           </div>
+        </div>
+      </div>
+      
+      <div class="demo-links"><a href="servicos-en.html#crm" class="inline-link">CRM and retention</a>
+       <a href="#audio" class="inline-link">Next demo</a></div>
+    </div>
+   </section><section id="audio" class="lab cols" aria-labelledby="lab-2" data-lab>
+    <div>
+      <div class="demo-schematic demo-audio">
+   <div class="backplate" aria-hidden="true"><picture data-element="ar" class="is-current">
+      
+      <source type="image/avif" srcset="assets/images/ar-pos-venda-m.avif 864w, assets/images/ar-pos-venda.avif 1536w" sizes="(max-width:760px) max(520px, 95vw), (max-width:1020px) 580px, 660px">
+      <img src="assets/images/ar-pos-venda.webp" srcset="assets/images/ar-pos-venda-m.webp 864w, assets/images/ar-pos-venda.webp 1536w" sizes="(max-width:760px) max(520px, 95vw), (max-width:1020px) 580px, 660px" width="1536" height="1024" alt="" decoding="async" loading="lazy">
+    </picture></div>
+   <div class="flow-card" data-preview="0" >
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span>Order in transit</span></div>
+    <dl><div><dt>Payment</dt><dd class="">Approved</dd></div><div><dt>Out for delivery</dt><dd class="">08:15</dd></div><div><dt>Expected</dt><dd class="good">Today</dd></div></dl>
+   </div><div class="flow-card" data-preview="1" hidden>
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span>Pickup discrepancy</span></div>
+    <dl><div><dt>Dispatch</dt><dd class="">Recorded</dd></div><div><dt>Pickup</dt><dd class="">No scan</dd></div><div><dt>Logistics</dt><dd class="attention">Check</dd></div></dl>
+   </div><div class="flow-card" data-preview="2" hidden>
+    <div class="flow-head"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span>Reshipment approval</span></div>
+    <dl><div><dt>Shipment</dt><dd class="">Lost</dd></div><div><dt>Stock</dt><dd class="">1 unit</dd></div><div><dt>Reshipment</dt><dd class="attention">In review</dd></div></dl>
+   </div>
+  </div>
+      <p class="ds-label ">03 &nbsp; / &nbsp; Post-purchase &nbsp; / &nbsp; Electronics</p>
+      <h2 id="lab-2" class="sub-title">“My headphones were due yesterday. Can you check?”</h2>
+    </div>
+    <div class="decision">
+      <div class="enhance">
+        <p class="ds-label ">Choose a condition</p>
+        <div class="switch" role="group" aria-label="Post-purchase">
+         <button type="button" data-choice="0" aria-pressed="true" aria-controls="audio-0">In transit</button><button type="button" data-choice="1" aria-pressed="false" aria-controls="audio-1">No tracking</button><button type="button" data-choice="2" aria-pressed="false" aria-controls="audio-2">Replacement</button>
+        </div>
+      </div>
+      <div aria-live="polite" class="steps-out">
+        <div id="audio-0" data-panel="0">
+           <noscript><h3>In transit</h3></noscript>
+           <p class="body-copy">Payment is confirmed. The carrier logged the package out for delivery at 8:15 a.m. and updated the estimate to today.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Share the new estimate</h3>
+             <p class="body-copy">Support receives the last scan and tracking link. If delivery is not confirmed, the case returns for follow-up.</p>
+             <p class="small"><strong>Source</strong>Orders · Payment · Carrier tracking</p>
+           </div>
+        </div><div id="audio-1" data-panel="1">
+           <noscript><h3>No tracking</h3></noscript>
+           <p class="body-copy">The store marked the order as dispatched. The carrier has not confirmed receipt and there is no revised delivery date.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Request pickup verification</h3>
+             <p class="body-copy">The agent forwards the order and both records to the logistics team. Support tells the customer about the investigation and waits for confirmation before promising a delivery date.</p>
+             <p class="small"><strong>Source</strong>ERP · Dispatch  /  Carrier · Missing scan</p>
+           </div>
+        </div><div id="audio-2" data-panel="2">
+           <noscript><h3>Replacement</h3></noscript>
+           <p class="body-copy">The carrier reported a lost parcel. There is one unit in stock, but a replacement requires approval.</p>
+           <div class="next-move">
+             <p class="ds-label blue">Next action</p>
+             <h3>Request human approval</h3>
+             <p class="body-copy">The owner receives the costs and replacement or refund options. Their decision is logged on the order before any change.</p>
+             <p class="small"><strong>Source</strong>Tracking · Inventory · Replacement policy</p>
+           </div>
+        </div>
+      </div>
+      
+      <div class="demo-links"><a href="servicos-en.html#agentes" class="inline-link">AI agents and automation</a>
+       <a href="#corrida" class="inline-link">Back to first demo</a></div>
+    </div>
+   </section>
+ </div>
+ <dialog class="crm-sheet" aria-labelledby="crm-title" id="ficha-crm" aria-describedby="crm-notice">
+     <div class="sheet-bar">
+       <p class="ds-label ">Simulation &nbsp; / &nbsp; CRM</p>
+       <button type="button" data-close aria-label="Close record"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-close"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+     </div>
+     <div class="sheet-inner">
+       <h2 class="sub-title" id="crm-title">Sales record</h2>
+       <p class="small" id="crm-notice">Fictional data. Choices are discarded when you close this record.</p>
+       <div class="snippet">
+          <p>“My foot measures 26 cm. What size should I order?”</p>
+          <p class="ds-label ">WhatsApp &nbsp; / &nbsp; Running shoes &nbsp; / &nbsp; BR</p>
+       </div>
+       <div class="record-facts">
+        <dl>
+         <div><dt>Campaign</dt><dd>Paid search · Running</dd></div>
+         <div><dt>Owner</dt><dd data-owner></dd></div>
+         <div><dt>Source</dt><dd data-source></dd></div>
+        </dl>
+       </div>
+       <div class="review-step" aria-live="polite">
+        <p class="ds-label blue waiting">Pending decision</p>
+        <p class="ds-label blue reviewed">Human review complete</p>
+        <div data-variant-id="0" data-owner-name="Sales" data-reference="Catalog · Model chart, revision 4" hidden>
+          <p class="waiting">The size chart and the store both indicate BR 40. The sales associate checks the Brazilian sizing scale with the customer.</p><p class="reviewed">The sales associate verified the measurement and sent the size 40 option.</p>
+         </div><div data-variant-id="1" data-owner-name="Catalog and sales" data-reference="Store · Revision 3  /  Manufacturer · Revision 4" hidden>
+          <p class="waiting">The store indicates 39 and the manufacturer 40. The recommendation is on hold until the catalog team checks.</p><p class="reviewed">The catalog manager verified revision 4 and corrected the page to show size 40. The team added a test for this discrepancy to the next update.</p>
+         </div><div data-variant-id="2" data-owner-name="Retail store and sales" data-reference="Verified chart · Store inventory" hidden>
+          <p class="waiting">Size 40 is listed only at the retail store. Staff need to verify inventory before offering pickup.</p><p class="reviewed">The store verified the item and confirmed pickup was possible. The sales associate offered the option to the customer.</p>
+         </div>
+       </div>
+       <button class="ds-action waiting" type="button" data-review>Simulate human review</button>
+       <div class="reviewed finish-step">
+         <p class="ds-label ">Choose an outcome</p>
+         <div class="switch" role="group" aria-label="Sales outcome">
+           <button type="button" aria-pressed="false" data-outcome="paid">Paid order</button>
+           <button type="button" aria-pressed="false" data-outcome="lost">Lost sale</button>
+         </div>
+         <div class="outcome" aria-live="polite">
+           <p data-paid class="body-copy" hidden>Simulated order #1042 confirmed. The media team can trace the campaign to the conversation and purchase.</p>
+           <div data-lost hidden>
+            <label for="reason">Reason for loss</label>
+            <div class="choose">
+              <select class="ds-field" id="reason"><option value="">Select a reason</option><option>Price</option><option>Shipping cost or delivery time</option><option>Out of stock</option><option>Product question</option><option>Pickup unavailable</option></select><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-chevron"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+            <p data-reason-result class="body-copy" hidden></p>
+           </div>
+         </div>
+         <button class="inline-link" type="button" data-again>Start over</button>
+       </div>
+     </div>
+    </dialog>
+ <section class="ds-wrap end-block">
+      <h2 class="ds-heading">What does your sales team need to check today?</h2><a href="contato-en.html?tema=venda" class="ds-action">Discuss assisted sales</a>
+    </section>
+</main>
+<footer class="foot">
+    <div class="ds-wrap">
+      <div class="foot-grid">
+        <div><a class="brand" href="index-en.html" aria-label="Ascensão Company, home"><span class="brand-mark" aria-hidden="true"></span><span>Ascensão<small>Company</small></span></a></div>
+        <div><p class="mono">Services</p><a href="servicos-en.html#economia-real">Real economy businesses</a><a href="servicos-en.html#crescimento">DTC growth</a><a href="servicos-en.html#commerce">E-commerce</a><a href="servicos-en.html#engenharia">Engineering and AI</a><a href="servicos-en.html">All services</a></div><div><p class="mono">Ascensão</p><a href="metodo-en.html">How we work</a><a href="index-en.html#diferenciais">Why Ascensão</a><a href="metodo-en.html#entrega">Handover and support</a><a href="contato-en.html">Contact</a></div><div><p class="mono">Resources</p><a href="ia-en.html">AI in action</a><a href="margem-en.html">Margin calculator</a><a href="insights-en.html">Insights</a><a href="index-en.html#ecossistema">Ecosystem</a><a href="index-en.html#perguntas">FAQs</a></div><div><p class="mono">Get in touch</p><a href="mailto:contato@ascensaocompany.com.br">contato@ascensaocompany.com.br</a><a href="https://wa.me/5533997009971">WhatsApp</a><a href="contato-en.html?tema=diagnostico">Request an assessment</a></div>
+      </div>
+      <div class="foot-line"><small>© <span data-year>2026</span> Ascensão Company</small>
+        <a href="privacidade-en.html">Privacy</a>
+        <div class="theme-options enhance" role="group" aria-label="Appearance">
+    <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-sun"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg></button>
+    <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-moon"><path d="M20.8 13.7A9 9 0 0 1 10.3 3.2 9 9 0 1 0 20.8 13.7Z"/></svg></button>
+    <button type="button" data-theme-choice="system" aria-pressed="true" title="Use system theme"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i i-system"><rect x="2" y="3.5" width="20" height="14" rx="2"/><path d="M12 17.5v3M8 20.5h8"/></svg>System</button>
+  </div>
+        <a href="#topo">Back to top</a>
+      </div>
+    </div>
+  </footer>
+<svg class="prism-defs" aria-hidden="true" focusable="false" width="0" height="0">
+ <defs>
+  <filter id="prism-wide" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="7.5 3" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-20" result="left"/>
+   <feOffset in="soft" dx="20" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+  <filter id="prism-small" color-interpolation-filters="sRGB" x="-10%" y="-20%" width="120%" height="140%">
+   <feGaussianBlur in="SourceGraphic" stdDeviation="4 2" edgeMode="duplicate" result="soft"/>
+   <feOffset in="soft" dx="-9" result="left"/>
+   <feOffset in="soft" dx="9" result="right"/>
+   <feColorMatrix in="left" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+   <feColorMatrix in="soft" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+   <feColorMatrix in="right" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+   <feBlend in="red" in2="green" mode="screen"/>
+   <feBlend in2="blue" mode="screen"/>
+  </filter>
+ </defs>
+</svg>
+<div class="page-prism" aria-hidden="true"></div>
+</body>
+</html>
